@@ -4,7 +4,7 @@
 
 **Four little monsters, three original songs, and a glowing Halloween street.** Midnight Rhythm Parade is a four-lane browser music game created for [Sprunki Game](https://sprunki-game.top/). Meet the gold timing line, build a lantern-lit combo, or slow the whole chart down for practice. Pumpkin, cat, ghost, and bat are ready for your next beat.
 
-**[Play online](https://halloween-rhythm-parade.crazy3d.org/)** · [All Halloween games](https://github.com/AshinTop/halloween-games) · [Embedding guide](EMBEDDING.md) · [Design notes](DESIGN.md)
+**[Play online](https://crazy3d.org/halloween-rhythm-parade)** · [All Halloween games](https://github.com/AshinTop/halloween-games) · [Embedding guide](EMBEDDING.md) · [Design notes](DESIGN.md)
 
 **Document languages:** English, 简体中文, Español, Português (Brasil), 日本語. **Game interface:** English and Simplified Chinese only; the other README languages do not add in-game translations.
 
@@ -74,6 +74,8 @@ Actual game interface in a compact browser iframe. This illustrates the layout; 
 
 ## Embed it on your site
 
+Player page: [Play on Crazy3D](https://crazy3d.org/halloween-rhythm-parade). For embedding, use the direct game URL `https://halloween-rhythm-parade.crazy3d.org/`, not the Crazy3D page. Keep the iframe example below on the game subdomain.
+
 ```html
 <iframe src="https://halloween-rhythm-parade.crazy3d.org/"
   title="Midnight Rhythm Parade"
@@ -103,10 +105,10 @@ The game source does not require an account, remote API, advertising SDK, or ext
 
 ## More moonlit adventures 🍬
 
-- [Pumpkin Jam](https://halloween-sprunki.crazy3d.org/) · [Source](https://github.com/AshinTop/halloween-sprunki) — Build an original Halloween monster band.
-- [Ghostkeeper Maze 3D](https://halloween-haunted-maze.crazy3d.org/) · [Source](https://github.com/AshinTop/halloween-haunted-maze) — Explore first-person corridors and rescue lantern spirits.
-- [Moonlit Mirrors](https://halloween-mirror-hearts.crazy3d.org/) · [Source](https://github.com/AshinTop/halloween-mirror-hearts) — Bring two mirrored ghosts home together.
-- [Trick-or-Treat TriPeaks](https://halloween-tripeaks.crazy3d.org/) · [Source](https://github.com/AshinTop/halloween-tripeaks) — Higher-or-lower solitaire and Moon Bridges.
+- [Pumpkin Jam](https://crazy3d.org/halloween-sprunki) · [Source](https://github.com/AshinTop/halloween-sprunki) — Build an original Halloween monster band.
+- [Ghostkeeper Maze 3D](https://crazy3d.org/halloween-haunted-maze) · [Source](https://github.com/AshinTop/halloween-haunted-maze) — Explore first-person corridors and rescue lantern spirits.
+- [Moonlit Mirrors](https://crazy3d.org/halloween-mirror-hearts) · [Source](https://github.com/AshinTop/halloween-mirror-hearts) — Bring two mirrored ghosts home together.
+- [Trick-or-Treat TriPeaks](https://crazy3d.org/halloween-tripeaks) · [Source](https://github.com/AshinTop/halloween-tripeaks) — Higher-or-lower solitaire and Moon Bridges.
 
 ## Credits and a little support
 

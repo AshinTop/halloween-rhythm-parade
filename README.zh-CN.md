@@ -4,7 +4,7 @@
 
 **四只小怪物，三首原创曲，一条亮起南瓜灯的街道。** Midnight Rhythm Parade 是为 [Sprunki Game](https://sprunki-game.top/) 创作的四轨浏览器音乐游戏。在音符到达金色判定线时敲下节拍，让连击点亮巡游，也可以放慢整张谱面温柔练习。南瓜、猫咪、幽灵和蝙蝠已经准备好出发。
 
-**[在线试玩](https://halloween-rhythm-parade.crazy3d.org/)** · [万圣节游戏总合集](https://github.com/AshinTop/halloween-games) · [嵌入说明](EMBEDDING.md) · [设计说明](DESIGN.md)
+**[在线试玩](https://crazy3d.org/halloween-rhythm-parade)** · [万圣节游戏总合集](https://github.com/AshinTop/halloween-games) · [嵌入说明](EMBEDDING.md) · [设计说明](DESIGN.md)
 
 **文档语言：** English、简体中文、Español、Português (Brasil)、日本語。**游戏界面目前仅支持英语和简体中文**；西班牙语、葡萄牙语和日语版本为完整说明文档，并非已实现的界面翻译。
 
@@ -74,6 +74,8 @@
 
 ## 嵌入你的站点
 
+玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/halloween-rhythm-parade)。嵌入时使用游戏直连地址 `https://halloween-rhythm-parade.crazy3d.org/`，不要把 Crazy3D 游戏介绍页用作 iframe；下方示例保留游戏子域名。
+
 ```html
 <iframe src="https://halloween-rhythm-parade.crazy3d.org/"
   title="Midnight Rhythm Parade"
@@ -103,10 +105,10 @@ npm test
 
 ## 下一段月光小冒险 🍬
 
-- [Pumpkin Jam](https://halloween-sprunki.crazy3d.org/) · [源码](https://github.com/AshinTop/halloween-sprunki) — 组建原创万圣节怪物乐队.
-- [Ghostkeeper Maze 3D](https://halloween-haunted-maze.crazy3d.org/) · [源码](https://github.com/AshinTop/halloween-haunted-maze) — 探索第一人称迷宫，接回南瓜灯幽灵.
-- [Moonlit Mirrors](https://halloween-mirror-hearts.crazy3d.org/) · [源码](https://github.com/AshinTop/halloween-mirror-hearts) — 让镜像移动的双幽灵一起到家.
-- [Trick-or-Treat TriPeaks](https://halloween-tripeaks.crazy3d.org/) · [源码](https://github.com/AshinTop/halloween-tripeaks) — 高低相邻接龙与月亮桥.
+- [Pumpkin Jam](https://crazy3d.org/halloween-sprunki) · [源码](https://github.com/AshinTop/halloween-sprunki) — 组建原创万圣节怪物乐队.
+- [Ghostkeeper Maze 3D](https://crazy3d.org/halloween-haunted-maze) · [源码](https://github.com/AshinTop/halloween-haunted-maze) — 探索第一人称迷宫，接回南瓜灯幽灵.
+- [Moonlit Mirrors](https://crazy3d.org/halloween-mirror-hearts) · [源码](https://github.com/AshinTop/halloween-mirror-hearts) — 让镜像移动的双幽灵一起到家.
+- [Trick-or-Treat TriPeaks](https://crazy3d.org/halloween-tripeaks) · [源码](https://github.com/AshinTop/halloween-tripeaks) — 高低相邻接龙与月亮桥.
 
 ## 制作说明与支持
 

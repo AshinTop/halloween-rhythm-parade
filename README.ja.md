@@ -4,7 +4,7 @@
 
 **4 匹の小さなモンスター、3 曲のオリジナル音楽、灯りのともるハロウィンの通り。** Midnight Rhythm Parade は [Sprunki Game](https://sprunki-game.top/) のために作られた 4 レーンのブラウザー音楽ゲームです。金色の判定線に合わせて叩き、コンボでランタンを灯しましょう。ゆっくり練習するモードもあります。
 
-**[今すぐ遊ぶ](https://halloween-rhythm-parade.crazy3d.org/)** · [ハロウィンゲーム集](https://github.com/AshinTop/halloween-games) · [埋め込みガイド](EMBEDDING.md) · [設計ノート](DESIGN.md)
+**[今すぐ遊ぶ](https://crazy3d.org/halloween-rhythm-parade)** · [ハロウィンゲーム集](https://github.com/AshinTop/halloween-games) · [埋め込みガイド](EMBEDDING.md) · [設計ノート](DESIGN.md)
 
 **README の言語：** English、简体中文、Español、Português (Brasil)、日本語。**ゲーム内の表示は英語と簡体字中国語のみ**です。日本語などの README があっても、ゲームのメニューがその言語に対応しているわけではありません。
 
@@ -74,6 +74,8 @@ Perfect は **±55 ms**、Good は **±115 ms**、Okay は **±180 ms** の範�
 
 ## 自分のサイトに埋め込む
 
+プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-rhythm-parade)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://halloween-rhythm-parade.crazy3d.org/` を使用してください。下の iframe 例ではゲームのサブドメインを使用しています。
+
 ```html
 <iframe src="https://halloween-rhythm-parade.crazy3d.org/"
   title="Midnight Rhythm Parade"
@@ -103,10 +105,10 @@ npm test
 
 ## 月明かりの下でもうひと遊び 🍬
 
-- [Pumpkin Jam](https://halloween-sprunki.crazy3d.org/) · [ソース](https://github.com/AshinTop/halloween-sprunki) — ハロウィンのモンスターバンドを組む.
-- [Ghostkeeper Maze 3D](https://halloween-haunted-maze.crazy3d.org/) · [ソース](https://github.com/AshinTop/halloween-haunted-maze) — 一人称の迷宮でランタンの精霊を探す.
-- [Moonlit Mirrors](https://halloween-mirror-hearts.crazy3d.org/) · [ソース](https://github.com/AshinTop/halloween-mirror-hearts) — 鏡のように動く二人のおばけを家へ.
-- [Trick-or-Treat TriPeaks](https://halloween-tripeaks.crazy3d.org/) · [ソース](https://github.com/AshinTop/halloween-tripeaks) — 前後の数字をつなぐソリティアと Moon Bridge.
+- [Pumpkin Jam](https://crazy3d.org/halloween-sprunki) · [ソース](https://github.com/AshinTop/halloween-sprunki) — ハロウィンのモンスターバンドを組む.
+- [Ghostkeeper Maze 3D](https://crazy3d.org/halloween-haunted-maze) · [ソース](https://github.com/AshinTop/halloween-haunted-maze) — 一人称の迷宮でランタンの精霊を探す.
+- [Moonlit Mirrors](https://crazy3d.org/halloween-mirror-hearts) · [ソース](https://github.com/AshinTop/halloween-mirror-hearts) — 鏡のように動く二人のおばけを家へ.
+- [Trick-or-Treat TriPeaks](https://crazy3d.org/halloween-tripeaks) · [ソース](https://github.com/AshinTop/halloween-tripeaks) — 前後の数字をつなぐソリティアと Moon Bridge.
 
 ## 制作クレジットと応援
 
