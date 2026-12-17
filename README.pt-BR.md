@@ -50,7 +50,7 @@ Há suporte a toques simultâneos. Segurar uma tecla não gera acertos repetidos
 
 ## Volte à sua música favorita
 
-Um [link de treino de Velvet Wings](https://halloween-rhythm-parade.crazy3d.org/#song=velvet-wings&practice=1) compartilha música e velocidade, sem iniciar o áudio ou enviar uma apresentação.
+Um [link de treino de Velvet Wings](https://crazy3d.org/embed/halloween-rhythm-parade/#song=velvet-wings&practice=1) compartilha música e velocidade, sem iniciar o áudio ou enviar uma apresentação.
 
 Idioma, som, ajuste de tempo e recordes normais ficam no navegador. Uma apresentação incompleta não é retomada depois de sair. A página oculta ou o áudio interrompido pausa automaticamente; continue ao voltar, sem ouvir sons acumulados.
 
@@ -70,14 +70,14 @@ Idioma, som, ajuste de tempo e recordes normais ficam no navegador. Uma apresent
 
 Interface real capturada em um iframe compacto no navegador. A imagem mostra a organização dos controles; não representa um teste de desempenho em um celular físico.
 
-[Assista à apresentação de 24 segundos](https://halloween-rhythm-parade.crazy3d.org/intro.html) · [Baixe o MP4 com legendas](docs/media/intro.mp4). O vídeo é silencioso e foi montado com capturas reais do jogo, não com uma partida gravada continuamente. As imagens registram a interface na data da captura e podem ser anteriores a melhorias visuais posteriores.
+[Assista à apresentação de 24 segundos](https://crazy3d.org/embed/halloween-rhythm-parade/intro.html) · [Baixe o MP4 com legendas](docs/media/intro.mp4). O vídeo é silencioso e foi montado com capturas reais do jogo, não com uma partida gravada continuamente. As imagens registram a interface na data da captura e podem ser anteriores a melhorias visuais posteriores.
 
 ## Coloque o jogo no seu site
 
-Página para jogar: [Jogar na Crazy3D](https://crazy3d.org/halloween-rhythm-parade). Para incorporar o jogo, use o endereço direto `https://halloween-rhythm-parade.crazy3d.org/`, não a página da Crazy3D. O exemplo de iframe abaixo mantém o subdomínio do jogo.
+Página para jogar: [Jogar na Crazy3D](https://crazy3d.org/halloween-rhythm-parade). Para incorporar o jogo, use o endereço direto `https://crazy3d.org/embed/halloween-rhythm-parade/`, não a página da Crazy3D.
 
 ```html
-<iframe src="https://halloween-rhythm-parade.crazy3d.org/"
+<iframe src="https://crazy3d.org/embed/halloween-rhythm-parade/"
   title="Midnight Rhythm Parade"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>
