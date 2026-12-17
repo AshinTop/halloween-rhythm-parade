@@ -50,7 +50,7 @@ Multiple touches support chords. Holding a key does not repeatedly score hits, a
 
 ## Return to your favorite song
 
-[A Velvet Wings practice link](https://halloween-rhythm-parade.crazy3d.org/#song=velvet-wings&practice=1) shares the song and speed choice. It does not start playback or upload a performance.
+[A Velvet Wings practice link](https://crazy3d.org/embed/halloween-rhythm-parade/#song=velvet-wings&practice=1) shares the song and speed choice. It does not start playback or upload a performance.
 
 Language, sound, timing offset, and normal-speed best scores stay in the current browser. An unfinished performance is not restored after leaving. Hidden pages or interrupted audio pause automatically; resume when you return instead of hearing a backlog.
 
@@ -70,14 +70,14 @@ Language, sound, timing offset, and normal-speed best scores stay in the current
 
 Actual game interface in a compact browser iframe. This illustrates the layout; it is not a physical-phone performance test.
 
-[Watch the 24-second introduction](https://halloween-rhythm-parade.crazy3d.org/intro.html) · [Download the captioned MP4](docs/media/intro.mp4). This silent visual tour is assembled from actual game screenshots, not a continuous gameplay recording. The screenshots and video show captured interface states and may predate later visual refinements.
+[Watch the 24-second introduction](https://crazy3d.org/embed/halloween-rhythm-parade/intro.html) · [Download the captioned MP4](docs/media/intro.mp4). This silent visual tour is assembled from actual game screenshots, not a continuous gameplay recording. The screenshots and video show captured interface states and may predate later visual refinements.
 
 ## Embed it on your site
 
-Player page: [Play on Crazy3D](https://crazy3d.org/halloween-rhythm-parade). For embedding, use the direct game URL `https://halloween-rhythm-parade.crazy3d.org/`, not the Crazy3D page. Keep the iframe example below on the game subdomain.
+Player page: [Play on Crazy3D](https://crazy3d.org/halloween-rhythm-parade). For embedding, use the direct game URL `https://crazy3d.org/embed/halloween-rhythm-parade/`, not the Crazy3D page.
 
 ```html
-<iframe src="https://halloween-rhythm-parade.crazy3d.org/"
+<iframe src="https://crazy3d.org/embed/halloween-rhythm-parade/"
   title="Midnight Rhythm Parade"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>

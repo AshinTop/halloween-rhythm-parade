@@ -3,7 +3,7 @@
 ## Player page and iframe source / 玩家页面与嵌入地址
 
 - Player page / 玩家页面: [Crazy3D](https://crazy3d.org/halloween-rhythm-parade)
-- Iframe source / iframe 地址: `https://halloween-rhythm-parade.crazy3d.org/`
+- Iframe source / iframe 地址: `https://crazy3d.org/embed/halloween-rhythm-parade/`
 
 Use the game subdomain for iframe embedding, not the Crazy3D player page. 游戏嵌入请使用上面的独立子域名，不要嵌入 Crazy3D 游戏页面。
 
@@ -16,7 +16,7 @@ Primary integration: `sprunki-game.top`. Its existing desktop player allocates a
 
 ```html
 <iframe
-  src="https://halloween-rhythm-parade.crazy3d.org/"
+  src="https://crazy3d.org/embed/halloween-rhythm-parade/"
   title="Midnight Rhythm Parade"
   width="1160"
   height="654"

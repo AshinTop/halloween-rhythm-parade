@@ -50,7 +50,7 @@ Perfect は **±55 ms**、Good は **±115 ms**、Okay は **±180 ms** の範�
 
 ## 好きな曲へ戻る
 
-[Velvet Wings の練習リンク](https://halloween-rhythm-parade.crazy3d.org/#song=velvet-wings&practice=1) なら曲と速度を共有できます。自動再生や演奏のアップロードは行いません。
+[Velvet Wings の練習リンク](https://crazy3d.org/embed/halloween-rhythm-parade/#song=velvet-wings&practice=1) なら曲と速度を共有できます。自動再生や演奏のアップロードは行いません。
 
 言語、音、タイミング設定、通常速度の記録はブラウザーに保存します。離れたページから途中の演奏は復元しません。ページが隠れる、または音声が中断すると自動で一時停止します。戻って再開すれば、たまった音をまとめて再生することはありません。
 
@@ -70,14 +70,14 @@ Perfect は **±55 ms**、Good は **±115 ms**、Okay は **±180 ms** の範�
 
 実際のブラウザーで、小さな iframe 内の画面を撮影しています。画面構成を示す画像であり、実機スマートフォンの性能テストではありません。
 
-[24 秒の紹介動画を見る](https://halloween-rhythm-parade.crazy3d.org/intro.html) · [字幕付き MP4 をダウンロード](docs/media/intro.mp4)。無音の動画は実際のゲーム画面を並べた紹介で、連続したプレイの録画ではありません。画像や動画は撮影時点の画面を記録しており、その後の演出変更が含まれない場合があります。
+[24 秒の紹介動画を見る](https://crazy3d.org/embed/halloween-rhythm-parade/intro.html) · [字幕付き MP4 をダウンロード](docs/media/intro.mp4)。無音の動画は実際のゲーム画面を並べた紹介で、連続したプレイの録画ではありません。画像や動画は撮影時点の画面を記録しており、その後の演出変更が含まれない場合があります。
 
 ## 自分のサイトに埋め込む
 
-プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-rhythm-parade)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://halloween-rhythm-parade.crazy3d.org/` を使用してください。下の iframe 例ではゲームのサブドメインを使用しています。
+プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-rhythm-parade)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://crazy3d.org/embed/halloween-rhythm-parade/` を使用してください。
 
 ```html
-<iframe src="https://halloween-rhythm-parade.crazy3d.org/"
+<iframe src="https://crazy3d.org/embed/halloween-rhythm-parade/"
   title="Midnight Rhythm Parade"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>
